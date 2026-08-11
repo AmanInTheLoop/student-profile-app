@@ -1,0 +1,210 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f7fb;
+  color: #333;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Header */
+
+.header {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #2563eb;
+  color: white;
+}
+
+.header h1 {
+  margin-bottom: 8px;
+}
+
+/* Main Container */
+
+.container {
+  width: 90%;
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+/* Student Profile */
+
+.profile-card {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.student-info h2 {
+  margin-bottom: 15px;
+}
+
+.student-info p {
+  margin: 8px 0;
+}
+
+/* Buttons */
+
+.button,
+.submit-button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 10px 5px;
+}
+
+.button:hover,
+.submit-button:hover {
+  background-color: #1d4ed8;
+}
+
+.hello-button {
+  background-color: #16a34a;
+}
+
+.hello-button:hover {
+  background-color: #15803d;
+}
+
+.details {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+
+.hello-message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* Section Cards */
+
+.section-card {
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.section-card h2 {
+  margin-bottom: 15px;
+}
+
+/* Status */
+
+.active {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.inactive {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+/* Skills */
+
+.skills-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background-color: #e0e7ff;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+
+/* Form */
+
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.submit-button {
+  align-self: flex-start;
+  margin: 0;
+}
+
+/* Footer */
+
+.footer {
+  text-align: center;
+  padding: 25px;
+  background-color: #1e293b;
+  color: white;
+  margin-top: 40px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    margin: 25px auto;
+  }
+
+  .profile-card,
+  .section-card {
+    padding: 20px;
+  }
+
+  .profile-image {
+    width: 120px;
+    height: 120px;
+  }
+}
